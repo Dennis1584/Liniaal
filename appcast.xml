@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Liniaal</title>
+    <link>https://raw.githubusercontent.com/Dennis1584/Liniaal/main/appcast.xml</link>
+    <description>Updates voor Liniaal</description>
+    <language>nl</language>
+    <item>
+      <title>Liniaal 1.0</title>
+      <pubDate>Wed, 16 Dec 2026 13:42:57 +0100</pubDate>
+      <sparkle:version>1</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h2>Liniaal 1.0</h2>
+<ul>
+<li>Meet afstanden en objecten op je scherm, in punten of pixels.</li>
+<li>Hulplijnen, kruisdraad, tolerantie voor schaduwen en screenshots met maten.</li>
+<li>Werkt zichzelf bij: bij een nieuwe versie krijgt de liniaal in de menubalk een rode stip.</li>
+</ul>
+]]></description>
+      <enclosure url="https://raw.githubusercontent.com/Dennis1584/Liniaal/main/Liniaal-1.0.zip" length="1901197" type="application/octet-stream" sparkle:edSignature="+tU7k0VOxZ0iknTMijc95ztcA1ybe64JDSFmfon5vPtRQXIHrGbsrD+zZXYjhi7NSsZEA+wq3FeAyv1zJESYCA=="/>
+    </item>
+  </channel>
+</rss>
